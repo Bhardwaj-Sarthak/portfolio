@@ -8,10 +8,6 @@ const resumeFileUrl =
 export function FormalIntroSection() {
   return (
     <section id="formal-intro" className="space-y-4">
-      <p className="text-lg text-slate-800">
-        And I am a data scientist by training, here is a more formal introduction.
-      </p>
-
       <div className="flex flex-wrap gap-3">
         <a
           href={resumeViewUrl}
