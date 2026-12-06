@@ -1,16 +1,13 @@
 import { socials } from "@/data/portfolio";
 
-const resumeViewUrl =
-  "https://github.com/Bhardwaj-Sarthak/Personal-Projects/blob/main/cv_bhardwaj_12_26.pdf";
-const resumeFileUrl =
-  "https://raw.githubusercontent.com/Bhardwaj-Sarthak/Personal-Projects/main/cv_bhardwaj_12_26.pdf";
+const resumeUrl = "/resume.pdf";
 
 export function FormalIntroSection() {
   return (
     <section id="formal-intro" className="space-y-4">
       <div className="flex flex-wrap gap-3">
         <a
-          href={resumeViewUrl}
+          href={resumeUrl}
           target="_blank"
           rel="noreferrer noopener"
           className="rounded-full bg-slate-900 px-5 py-3 text-sm font-medium text-white hover:bg-slate-700"
@@ -18,7 +15,7 @@ export function FormalIntroSection() {
           View Resume
         </a>
         <a
-          href={resumeFileUrl}
+          href={resumeUrl}
           download="Sarthak-Bhardwaj-CV.pdf"
           target="_blank"
           rel="noreferrer noopener"
@@ -30,7 +27,7 @@ export function FormalIntroSection() {
 
       <div className="overflow-hidden rounded-2xl border border-slate-300 bg-white/80 shadow-sm">
         <object
-          data={resumeFileUrl}
+          data={resumeUrl}
           type="application/pdf"
           aria-label="Sarthak Bhardwaj résumé"
           className="h-[70vh] min-h-[520px] w-full"
@@ -38,7 +35,7 @@ export function FormalIntroSection() {
           <div className="p-5 text-sm text-slate-700">
             Your browser could not display the PDF preview.{" "}
             <a
-              href={resumeViewUrl}
+              href={resumeUrl}
               target="_blank"
               rel="noreferrer noopener"
               className="font-medium underline"
